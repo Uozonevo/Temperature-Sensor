@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Mon May  6 20:22:19 2024
+# Process ID: 48952
+# Current directory: C:/ECE/ECE3300L/Temperature_Sensor/Temperature_Sensor.runs/synth_1
+# Command line: vivado.exe -log Top_Mod.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Top_Mod.tcl
+# Log file: C:/ECE/ECE3300L/Temperature_Sensor/Temperature_Sensor.runs/synth_1/Top_Mod.vds
+# Journal file: C:/ECE/ECE3300L/Temperature_Sensor/Temperature_Sensor.runs/synth_1\vivado.jou
+# Running On: DESKTOP-BSI61R4, OS: Windows, CPU Frequency: 2096 MHz, CPU Physical cores: 8, Host memory: 6387 MB
+#-----------------------------------------------------------
+source Top_Mod.tcl -notrace

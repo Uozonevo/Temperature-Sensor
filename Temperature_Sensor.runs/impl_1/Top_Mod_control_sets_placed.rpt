@@ -1,0 +1,86 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.2 (win64) Build 4029153 Fri Oct 13 20:14:34 MDT 2023
+| Date         : Mon May  6 20:25:27 2024
+| Host         : DESKTOP-BSI61R4 running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file Top_Mod_control_sets_placed.rpt
+| Design       : Top_Mod
+| Device       : xc7a100t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |     8 |
+|    Minimum number of control sets                        |     8 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    35 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |     8 |
+| >= 0 to < 4        |     1 |
+| >= 4 to < 6        |     1 |
+| >= 6 to < 8        |     1 |
+| >= 8 to < 10       |     2 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |     3 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              19 |           10 |
+| No           | No                    | Yes                    |              17 |            4 |
+| No           | Yes                   | No                     |              44 |           12 |
+| Yes          | No                    | No                     |               8 |            3 |
+| Yes          | No                    | Yes                    |               5 |            2 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++-----------------------------------+------------------------------------------------+----------------------------+------------------+----------------+--------------+
+|            Clock Signal           |                  Enable Signal                 |      Set/Reset Signal      | Slice Load Count | Bel Load Count | Bels / Slice |
++-----------------------------------+------------------------------------------------+----------------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG                    |                                                |                            |                2 |              3 |         1.50 |
+|  newClk_BUFG                      | i2cBus/FSM_sequential_state_reg_reg[4]_i_1_n_0 | BTNC_IBUF                  |                2 |              5 |         2.50 |
+|  sseg_display/sseg_reg[6]_i_2_n_0 |                                                |                            |                4 |              7 |         1.75 |
+|  newClk_BUFG                      | i2cBus/Temp_data_reg                           |                            |                3 |              8 |         2.67 |
+|  newClk_BUFG                      |                                                |                            |                4 |              9 |         2.25 |
+|  newClk_BUFG                      |                                                | BTNC_IBUF                  |                4 |             17 |         4.25 |
+|  clk_IBUF_BUFG                    |                                                | sseg_display/anode_select  |                5 |             17 |         3.40 |
+|  clk_IBUF_BUFG                    |                                                | slowClk/counter[0]_i_1_n_0 |                7 |             27 |         3.86 |
++-----------------------------------+------------------------------------------------+----------------------------+------------------+----------------+--------------+
+
+
